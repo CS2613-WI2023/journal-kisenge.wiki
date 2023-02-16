@@ -25,6 +25,8 @@ In recent years it has become industry standard to use Node.js as a run time env
 
 [Node Resource](https://www.codecademy.com/article/what-is-node)
 
+I haven't seen this in other languages but JavaScript supports the use of strict comparison in addition to regular comparison. The regular, ==, comparison applies type conversion before comparing. For example 0 and '0' would be equivalent. Strict comparison, ===,  does not convert anything. 0 and '0' would not be equivalent. Only identical values  of the same type are equal.
+
 
 
 
