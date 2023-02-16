@@ -1,16 +1,22 @@
 In this wiki page I will explain the intricacies of Javascript. 
 
+
+
+
 # Syntax & Semantics
 Javascript requires a semicolon at the end of every command. The common standard output for Javascript is console.log.
 Similarly to Python, variables are not typed. Variables can be declared using 4 different methods. 
 
 1) The first way is to use _let_. Using _let_ allows you to temporarily provide a different value to the variable, when in a different scope than where it is defined. A variable defined using _let_ does not allow you to redefine the value when in the same scope it is defined.
+
 2)The second way is to use _var_. Using var allows for the value to be changed anywhere in the code.
+
 3)The third way is to use _const_. A variable can be defined as an unchangeable constant using _const_.
+
 4)The fourth way is to to not use a defining key words and to just assign a value to the variable.
 [Variable Resources](https://www.w3schools.com/js/js_variables.asp)
 
-Javascript supports both the use of functions and methods.
+Javascript supports both the use of explicit functions and methods in different situations.
 Javascript functions are defined using the function keyword followed by the function name, and a bracket with parameters if required.
 ![image](https://user-images.githubusercontent.com/76875002/216785486-0f0f3744-595f-4cd0-9208-1a98e25c8327.png)
 [Functions Resource](https://www.w3schools.com/js/js_functions.asp)
@@ -21,12 +27,20 @@ In recent years it has become industry standard to use Node.js as a run time env
 
 
 
+
+
 # Supported Paradigms
 Javascript supports the object oriented paradigm using classes.
 Classes can created using the class keyword. Classes can have properties or values that are specifically connected to the object. Object properties can be accessed in the class using the _this_ keyword. Properties can be added to a class using the constructor function. Javascript's object oriented paradigm supports inheritance from parent objects. This can be done using the extends keyword to extend from the parent class, and using the super operator which passes parameters to the parent.
 
 Methods are similar to functions but do not require the function keyword, and they belong to objects and classes. Methods that return a property require the get keyword, while methods that change a properties value require the set keyword.
 [Method Resource](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Method_definitions)
+
+JavaScript is a single threaded language though it allows for synchronous and asynchronous programming. To achieve asynchronous programming promises, async and await. Promises run one function when the situation is successful and another one when unsuccessful, and they are able to pass data to these function. Another alternative is to use the await keyword which pauses data assigning until a promise has been resolved.
+[Async Resource](https://www.freecodecamp.org/news/asynchronous-javascript-explained/)
+
+
+
 
 
 # Data structures and Libraries
@@ -52,6 +66,9 @@ npm should not be confused with NVM. NVM stands for Node Version Manager. Instea
 
 [npm+NVM Resource 1](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/)
 [npm+NVM Resource 2](https://plainenglish.io/blog/how-to-use-npm-and-import-export-modules-in-javascript)
+
+
+
 
 
 #Under the hood
@@ -80,15 +97,20 @@ It is possible for JavaScript to interact with hardware. The first way is to wri
 #Things That Surprised Me + Take Aways
 Something I learned quite late was that the style guide recommends the use of using 2 spaces as opposed to indentation as different editors interpret tabs differently. Before learning about this I was quite confused about the inconsistency of the spacing sometimes.
 
-Using 
+I found some additional steps needed to be taken, and some normal JavaScript things didn't always work. For example I needed to create a package.json file in order to get importing to work.
+![image](https://user-images.githubusercontent.com/76875002/219453576-02a26267-cde7-40c6-acc4-e3011814bee5.png)
+Once I implemented this, I could no longer use "require" for importing.
+
+As the project progressed I began to see how JavaScript behaved differently from other languages I like, Java and Python for example. Tasks that could be achieved simply like input/output interactions and file reading were less straightforward in JavaScript due to unexpected asynchronous behaviors. Tasks were being completed in seemingly the incorrect order. It complicated simple tasks that are much simpler in other languages. And it is my least favorite thing about JavaScript. 
 
 
 
 
-## What is Javascript good for, and why. 
-JavaScript is only language that allows you to manipulate the DOM.
+
+## What is Javascript good for?. 
+Initially JavaScript was created to make websites interactive. JavaScript is the only language that allows you to manipulate the DOM. This pretty much means that JavaScript can edit anything in a webpage's HTML and CSS files. This is why JavaScript is well suited for front-end programming. JavaScript is also widely used for backend programming due to the ability to have code run on a Node server. Now with Node servers, its functionality has been extended to beyond websites as well.
 
 
 
-# Resources
+
 
