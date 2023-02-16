@@ -71,7 +71,7 @@ npm should not be confused with NVM. NVM stands for Node Version Manager. Instea
 
 
 
-#Under the hood
+# Under the hood
 JavaScript can be considered a scripting language. A scripting language like JavaScript is interpreted and it interacts with an existing system, this instance being web browsers.
 [ScriptingResource](https://www.techtarget.com/whatis/definition/scripting-language#:~:text=A%20scripting%20language%20is%20a,as%20C%20and%20C%2B%2B.)
 
@@ -94,7 +94,7 @@ JavaScript can interface with other languages through the use of cross compilers
 It is possible for JavaScript to interact with hardware. The first way is to write code in JavaScript and to use an API that makes the the hardware act as the API's client. Another newer way is to run JavaScript directly on an embedded system, though not all embedded systems are capable of this. Another option is to run JavaScript on a single-board computer, which in turn is capable of running Linux which in turn is capable of running Node.
 [JavaScript Hardware Resource](https://livebook.manning.com/book/javascript-on-things/chapter-1/89)
 
-#Things That Surprised Me + Take Aways
+# Things That Surprised Me + Take Aways
 Something I learned quite late was that the style guide recommends the use of using 2 spaces as opposed to indentation as different editors interpret tabs differently. Before learning about this I was quite confused about the inconsistency of the spacing sometimes.
 
 I found some additional steps needed to be taken, and some normal JavaScript things didn't always work. For example I needed to create a package.json file in order to get importing to work.
@@ -107,7 +107,7 @@ As the project progressed I began to see how JavaScript behaved differently from
 
 
 
-## What is Javascript good for?. 
+# What is Javascript good for?. 
 Initially JavaScript was created to make websites interactive. JavaScript is the only language that allows you to manipulate the DOM. This pretty much means that JavaScript can edit anything in a webpage's HTML and CSS files. This is why JavaScript is well suited for front-end programming. JavaScript is also widely used for backend programming due to the ability to have code run on a Node server. Now with Node servers, its functionality has been extended to beyond websites as well.
 
 
