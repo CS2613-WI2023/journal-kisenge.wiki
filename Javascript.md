@@ -15,6 +15,10 @@ Javascript functions are defined using the function keyword followed by the func
 ![image](https://user-images.githubusercontent.com/76875002/216785486-0f0f3744-595f-4cd0-9208-1a98e25c8327.png)
 [Functions Resource](https://www.w3schools.com/js/js_functions.asp)
 
+In recent years it has become industry standard to use Node.js as a run time environment for JavaScript applications. It saves time and adds simplicity to projects because if your project is running on a Node server (your computer), then you no longer need an HTML file to run your JavaScript program. Without Node, you would have to interact with your JavaScript code using the HTML file that is interpreted on an internet browser. This means you would need to use an input box on a webpage to collect information, and you would not be able to use your command line interface. 
+
+[Node Resource](https://www.codecademy.com/article/what-is-node)
+
 
 
 # Supported Paradigms
@@ -26,6 +30,29 @@ Methods are similar to functions but do not require the function keyword, and th
 
 
 # Data structures and Libraries
+JavaScript supports primitive values like strings, numbers, and booleans- however a variable's type isn't declared when it is being initialized. JavaScript uses dynamic typing to assign its type for us. It also uses weak typing. This means that a variable that was a number before can be reassigned to be a string- a variable can be reassigned to any type of value.
+
+The only natively supported data structures are arrays and objects. Objects can be used to construct other data structures. In JavaScript an object is a set of name and value pairs.
+
+![image](https://user-images.githubusercontent.com/76875002/219429278-e547b1cf-14b2-42de-8207-fd6db5ae1767.png)
+
+Properties can be accessed using the dot notation and the property name. For example the car's type can be accessed by using car.type. Similarly to classes, objects can also have methods, and they are initialized without the function key word.
+
+![image](https://user-images.githubusercontent.com/76875002/219434299-877a8d61-ce84-480c-ac23-f42055028a46.png)
+
+[Data Structures Resource 1](https://www.w3schools.com/js/js_objects.asp)
+[Data Structures Resource 2](https://www.freecodecamp.org/news/data-structures-in-javascript-with-examples/#trees)
+
+One of JavaScript's benefits is its ability to provide access to a large number of libraries to import. For this assignment I imported features from 'fs' for file interactivity, from 'axios' to facilitate requests and from 'node' to access the standard 
+communication streams. Libraries are very helpful.
+
+That is why Node has a packet manager/very large code repository called npm. In fact it is the largest software repository in the world. npm is why libraries have become such a large part of JavaScript's strengths. 
+
+npm should not be confused with NVM. NVM stands for Node Version Manager. Instead of directly downloading Node.js by yourself, NVM does that for you. Its benefit over downloading Node yourself, is that NVM allows for multiple versions of Node to be downloaded and for the running Node to be interchanged with other versions of Node, depending on the project. Without Node, you would have to delete your current Node version and install another one every time you want to switch, which is a lengthy process.
+
+[npm+NVM Resource 1](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/)
+[npm+NVM Resource 2](https://plainenglish.io/blog/how-to-use-npm-and-import-export-modules-in-javascript)
+
 
 #Under the hood
 JavaScript can be considered a scripting language. A scripting language like JavaScript is interpreted and it interacts with an existing system, this instance being web browsers.
@@ -49,6 +76,12 @@ JavaScript can interface with other languages through the use of cross compilers
 
 It is possible for JavaScript to interact with hardware. The first way is to write code in JavaScript and to use an API that makes the the hardware act as the API's client. Another newer way is to run JavaScript directly on an embedded system, though not all embedded systems are capable of this. Another option is to run JavaScript on a single-board computer, which in turn is capable of running Linux which in turn is capable of running Node.
 [JavaScript Hardware Resource](https://livebook.manning.com/book/javascript-on-things/chapter-1/89)
+
+#Things That Surprised Me + Take Aways
+Something I learned quite late was that the style guide recommends the use of using 2 spaces as opposed to indentation as different editors interpret tabs differently. Before learning about this I was quite confused about the inconsistency of the spacing sometimes.
+
+Using 
+
 
 
 
