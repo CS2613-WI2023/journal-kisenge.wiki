@@ -14,17 +14,27 @@ Functions can also be nested-
 A function can also be passed a function. 
 ![image](https://user-images.githubusercontent.com/76875002/221970678-4526a309-7afa-40e3-8aad-aed6ba09649d.png)
 
-
-
-
 Multiple identifiers can be created using the let* keyword. 
+
+Operations occur using a  (f param1 param2) format.
+Ex: 
+(+ 1 1)  ; => 2
+(remainder 5 2) ; => 1
+
+
     
 
 
 
 # Data Structures and Libraries 
 
-To use shapes, the #lang slideshow needs to be added into the Racket definition lang. 
+Lisp supports common various number formats like integers, binary, hexadecimal and more.
+
+Lists can be created by putting data in brackets, and lists can be nested in lists.
+Example: (1 2 3 ("a" "b" "c" (4 5 6)))
+
+To use shapes, the #lang slideshow needs to be added into the Racket definition lang. Other modules/libraries can be accessed by #lang 'moduleName'. Additional modules can be imported by using the require keyword.
+
 
 
 # Supported Paradigms
