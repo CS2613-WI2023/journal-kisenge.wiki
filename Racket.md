@@ -7,11 +7,11 @@ Racket is the descendant of Scheme which is a descendant of Lisp. Lisp is a lang
 
 Lists are enclosed in parentheses, operations are enclosed in parentheses and scopes are determined using parentheses. The > symbol is used to evaluate expressions.
 
-To reuse shapes the 'define' keyword can be used in the define- like so. To have more control of a 'definitions'/variable value, then the let keyword can be used to set a value in a specific scope.
+To set values the 'define' keyword can be used- like so. This is the equivalent of creating  a variable. To have more control of a 'definition's'/variable value, then the let keyword can be used to set a value in a specific scope.
 
 ![image](https://user-images.githubusercontent.com/76875002/221961233-6f72751c-80a7-4b0f-bd22-0bf080a63deb.png)
 
-Functions are defined like so- by providing the function name and parameters.
+Functions/procedures are defined like so- by providing the function name and parameters. They aremainly referred to as procedures in Racket but I will refer to them as functions to have continuity between wikis.
 ![image](https://user-images.githubusercontent.com/76875002/221961914-b9a80d3b-6702-479f-b904-cd7c73c6ed94.png)
 
 Functions can also be nested-
