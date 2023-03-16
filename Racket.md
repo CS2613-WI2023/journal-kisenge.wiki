@@ -8,6 +8,7 @@ Racket is the descendant of Scheme which is a descendant of Lisp. Lisp is a lang
 Lists are enclosed in parentheses, operations are enclosed in parentheses and scopes are determined using parentheses. The > symbol is used to evaluate expressions.
 
 To reuse shapes the 'define' keyword can be used in the define- like so. To have more control of a 'definitions'/variable value, then the let keyword can be used to set a value in a specific scope.
+
 ![image](https://user-images.githubusercontent.com/76875002/221961233-6f72751c-80a7-4b0f-bd22-0bf080a63deb.png)
 
 Functions are defined like so- by providing the function name and parameters.
@@ -24,11 +25,16 @@ Ex:
 (+ 1 1)  ; => 2
 (remainder 5 2) ; => 1
 
+Racket supports recursion by declaring the base case and the operations to complete before another recursion occurs. Helpful keywords like first and rest can be used to select items from the list being recursed on. Here is a simple example.
+![image](https://user-images.githubusercontent.com/76875002/225731644-a1126f0a-e71b-4656-a90e-d3910e965829.png)
+
+
 While loops can be achieved using recursion.
 ![image](https://user-images.githubusercontent.com/76875002/225716666-c05cffdb-9ed9-4e2a-b7ea-2e40b21074b8.png)
 
-    
+Lambda expressions act as anonymous functions to pass a value to a predetermined function. They are especially useful when going through a list to map or filter elements to a desired function.
 
+ 
 
 
 # Data Structures and Libraries 
@@ -39,6 +45,8 @@ Lists can be created by putting data in brackets, and lists can be nested in lis
 Example: (1 2 3 ("a" "b" "c" (4 5 6)))
 
 To use shapes, the #lang slideshow needs to be added into the Racket definition lang. Other modules/libraries can be accessed by #lang 'moduleName'. Additional modules can be imported by using the require keyword. There are a large number of libraries available, mainly for research and computation purposes, as opposed to visual design or for front end work. Racket is mainly used in the research environment.
+
+The default library contains many functions/definitions that are useful for working with lists, which saves a lot of time and effort.
 
 Racket supports a few data structures that are mainly differentiations of lists:
 pairs, lists, vectors, association list, vectors and the less limited structure type.
@@ -52,6 +60,8 @@ pairs, lists, vectors, association list, vectors and the less limited structure 
 
 Racket is mainly and foremost a functional programming language. It means that Racket is designed so that functions are self-contained.Functional programming avoids the concept of shared mutable data. Rather than relying on state, everything a function needs is passed as input-lists aren't mutated, functions return a new list every operation. Functional programming allows for expressions to be freely combined and wrapped because each is self contained.
 [Supported Paradigms Resource 1](https://beautifulracket.com/funstacker/)
+
+Racket expressions execute in the order they are set. so Racket may also be considered procedural.
 
 Though it is not a big focus Racket does also support Object Oriented Programming. They werent used in the assignment, but classes can be created and used.
 [Supported Paradigms Resource 2](https://docs.racket-lang.org/guide/classes.html)
@@ -74,14 +84,14 @@ Racket is not currently used to interface with hardware nor is being used in emb
 In Racket memory is not directly accessed. Instead Racket uses a garbage collector for memory management.
 [Under the Hood Resource 2](https://docs.racket-lang.org/reference/garbagecollection.html)
 
-Racket interacts reasonably well with other languages. Racket has a C API which allows you to embed Racket code into a C program. There is a RacketScript experimental library which enables plain JavaScript to be used in Racket. Another library exists to write Java into Racket.
+Racket interacts reasonably well with other languages. Racket has a C API which allows you to embed Racket code into a C program. There is a RacketScript experimental library which enables plain JavaScript to be used in Racket. As well, a library exists to write Java into Racket.
 [Under the Hood Resource 3](https://docs.racket-lang.org/inside/index.html)
 [Under the Hood Resource 4](https://docs.racket-lang.org/racketscript/rs-js-ffi.html)
 [Under the Hood Resource 5](https://docs.racket-lang.org/profj/#%28part._.Professor.J_.Languages_for_.Racket_.Modules%29)
 
 
 
-#Benefits and drawbacks
+# Benefits and drawbacks
 
 Though not used in the assignment one of Rackets strongest features are macros- which allow you to define patterns that modify/extend code/functions into new code. This in combination with other facilities allows for extension of the language, and why Racket is so popular for creating new "languages" or versions of languages. Language creation is one of the things Racket is used for.
 [Racket Benefits+Drawbacks Resource 1](https://docs.racket-lang.org/guide/languages.html)
