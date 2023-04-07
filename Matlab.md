@@ -94,6 +94,9 @@ For many people, these shortfalls are balanced out with another major benefit wh
 
 Personally, if I had to pay I would not/could not purchase Matlab. However, costs aside Matlab is great for easily running computations and calculations. Matlab is widely used which makes finding resources and answers quite simple, in addition to the well written and clear documentation which includes examples. 
 
+Finally, to creatively demonstrate how neat and extensively developed Matlab is, here is the inbuilt mine  sweeper game I discovered you could access.
+![image](https://user-images.githubusercontent.com/76875002/230557459-8bccf4ce-0f0a-4f57-bc75-64b261f3254a.png)
+
 
 [Benefits + Use Resource 1](https://www.javatpoint.com/advantages-and-disadvantages-of-matlab)
 
